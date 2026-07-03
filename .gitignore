@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+data/filings/
+data/companyfacts/
+data/indexes/
+data/statements/
+.venv/
+.pytest_cache/
+.DS_Store
+!data/statements/
+!data/indexes/

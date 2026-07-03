@@ -1,0 +1,23 @@
+# Core app
+streamlit>=1.40
+plotly>=5.24
+pandas>=2.2
+numpy>=2.0
+
+# Anthropic / RAG
+anthropic>=0.40
+faiss-cpu>=1.9
+
+# Embeddings (local default). Swap for voyageai if using the Voyage backend.
+sentence-transformers>=3.0
+
+# Data sources / parsing
+sec-edgar-downloader>=5.0
+fredapi>=0.5
+requests>=2.32
+beautifulsoup4>=4.12
+lxml>=5.0
+
+# Config and tooling
+python-dotenv>=1.0
+pytest>=8.0

@@ -1,0 +1,1 @@
+"""FinSight app package."""
